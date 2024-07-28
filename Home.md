@@ -1,4 +1,5 @@
-Welcome to the CRICKET-WEBSITE wiki!<!DOCTYPE html>
+Welcome to the CRICKET-WEBSITE wiki!
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -15,7 +16,6 @@ Welcome to the CRICKET-WEBSITE wiki!<!DOCTYPE html>
             <li><a href="#home">Home</a></li>
             <li><a href="#teams">Teams</a></li>
             <li><a href="#players">Players</a></li>
-            <li><a href="#schedule">Schedule</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
     </nav>
@@ -52,29 +52,9 @@ Welcome to the CRICKET-WEBSITE wiki!<!DOCTYPE html>
                 <li>Rehan Islam</li>
             </ul>
         </section>
-        <section id="schedule">
-            <h2>Match Schedule</h2>
-            <table>
-                <tr>
-                    <th>Date</th>
-                    <th>Opponent</th>
-                    <th>Venue</th>
-                </tr>
-                <tr>
-                    <td>2024-08-01</td>
-                    <td>Team A</td>
-                    <td>The Dreamers Cricket Ground</td>
-                </tr>
-                <tr>
-                    <td>2024-08-05</td>
-                    <td>Team B</td>
-                    <td>The Dreamers Cricket Ground</td>
-                </tr>
-                <!-- Add more matches as needed -->
-            </table>
-        </section>
         <section id="contact">
             <h2>Contact Us</h2>
+            <p>Phone: 9734609024</p>
             <form>
                 <label for="name">Name:</label>
                 <input type="text" id="name" name="name">
