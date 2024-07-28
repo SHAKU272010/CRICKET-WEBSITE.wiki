@@ -1,6 +1,4 @@
-Welcome to the CRICKET-WEBSITE wiki!
-
-<!DOCTYPE html>
+Welcome to the CRICKET-WEBSITE wiki!<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -15,7 +13,8 @@ Welcome to the CRICKET-WEBSITE wiki!
     <nav>
         <ul>
             <li><a href="#home">Home</a></li>
-            <li><a href="#team">Team</a></li>
+            <li><a href="#teams">Teams</a></li>
+            <li><a href="#players">Players</a></li>
             <li><a href="#schedule">Schedule</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
@@ -25,22 +24,33 @@ Welcome to the CRICKET-WEBSITE wiki!
             <h2>Welcome to Desi Cricket Diaries</h2>
             <p>Your ultimate source for all cricket updates and club details.</p>
         </section>
-        <section id="team">
-            <h2>Our Team</h2>
-            <div class="team-container">
-                <!-- Team members details -->
-                <div class="team-member">
-                    <img src="team_member_1.jpg" alt="Team Member 1">
-                    <h3>Team Member 1</h3>
-                    <p>Position: Batsman</p>
-                </div>
-                <div class="team-member">
-                    <img src="team_member_2.jpg" alt="Team Member 2">
-                    <h3>Team Member 2</h3>
-                    <p>Position: Bowler</p>
-                </div>
-                <!-- Add more team members as needed -->
-            </div>
+        <section id="teams">
+            <h2>Teams</h2>
+            <ul>
+                <li>Team Capitals</li>
+                <li>Knight Riders</li>
+                <li>Royal Challengers</li>
+                <li>Team Sunrisers</li>
+                <li>Warriors Squad</li>
+                <li>United Champions</li>
+            </ul>
+        </section>
+        <section id="players">
+            <h2>Players</h2>
+            <ul>
+                <li>Shakil Ahmed</li>
+                <li>Rejuanur Rahman</li>
+                <li>Khandakar Nur Kashif</li>
+                <li>Aiyaz Ahmed</li>
+                <li>Eshan Ali</li>
+                <li>Ariyan Haque</li>
+                <li>Jamil Akhtar</li>
+                <li>Farhan Hossain</li>
+                <li>Mahafuj</li>
+                <li>Fahim Galib Molla</li>
+                <li>Md Salim</li>
+                <li>Rehan Islam</li>
+            </ul>
         </section>
         <section id="schedule">
             <h2>Match Schedule</h2>
@@ -53,12 +63,12 @@ Welcome to the CRICKET-WEBSITE wiki!
                 <tr>
                     <td>2024-08-01</td>
                     <td>Team A</td>
-                    <td>Stadium 1</td>
+                    <td>The Dreamers Cricket Ground</td>
                 </tr>
                 <tr>
                     <td>2024-08-05</td>
                     <td>Team B</td>
-                    <td>Stadium 2</td>
+                    <td>The Dreamers Cricket Ground</td>
                 </tr>
                 <!-- Add more matches as needed -->
             </table>
